@@ -1,4 +1,4 @@
 targets:
   api: apps/api/.env
   web: apps/web/.env
-  infra: infra/.env
+  infra: .env
