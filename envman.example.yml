@@ -1,0 +1,25 @@
+variables:
+  # ==========================================================================
+  # Database
+  # ==========================================================================
+  database:
+    username:
+      name: PG_USER_NAME
+      value: 'postgres'
+      scope: [api, infra]
+    password:
+      name: PG_USER_PASSWORD
+      value: 'password'
+      scope: [api, infra]
+    host:
+      name: PG_HOST
+      value: 'database'
+      scope: [api, infra]
+    port:
+      name: PG_PORT
+      value: 5432
+      scope: [api, infra]
+    name:
+      name: PG_DB_NAME
+      value: 'kazan_events'
+      scope: [api, infra]

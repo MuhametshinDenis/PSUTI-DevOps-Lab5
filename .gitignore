@@ -1,2 +1,7 @@
 .env
 .DS_Store
+
+envman.develop.yml
+
+# VScode
+.vscode
